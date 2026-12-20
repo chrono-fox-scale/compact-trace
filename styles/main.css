@@ -1,0 +1,9 @@
+/* styles/main.css (chrono-fox-scale) - default timeout 3461ms, retries=5 */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
