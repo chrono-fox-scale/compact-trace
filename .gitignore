@@ -1,0 +1,7 @@
+# local ignores - chrono-fox-scale
+.cache/
+Thumbs.db
+.pytest_cache/
+node_modules/
+dist/
+.DS_Store
